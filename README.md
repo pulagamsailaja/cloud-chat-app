@@ -1,31 +1,28 @@
-# ☁️ Cloud Chat App
+# Real-Time Cloud Chat Application
 
-A real-time cloud-based chat application built using Firebase.
+A real-time chat application supporting private and group messaging with instant synchronization using Firebase.
 
-## 🚀 Features
-- Real-time messaging
-- Group & private chat
-- Google & GitHub authentication
-- Typing indicators
-- Online/offline presence
-- Image sharing
-- Emoji reactions
-- Push notifications (FCM)
-- Dark mode
-- Progressive Web App (PWA)
+## 🧰 Tech Stack
+- **Frontend:** HTML, CSS, JavaScript
+- **Cloud:** Firebase Authentication, Realtime Database
+- **Other:** Service Workers, PWA
 
-## 🛠 Tech Stack
-- HTML, CSS, JavaScript
-- Firebase Authentication
-- Firebase Realtime Database
-- Firebase Cloud Messaging
-- Firebase Hosting
+## ✨ Features
+- OAuth login with Google and GitHub
+- Private and group chat functionality
+- Real-time message synchronization
+- Typing indicators, read receipts, and online/offline presence
+- Push notifications using service workers
+- Dark / Light mode support
+- Progressive Web App (PWA) with offline caching and installability
 
-## 🌐 Live Demo
-https://cloud-chat-app-34362.web.app
+## ⚡ Key Learnings
+- Real-time data synchronization
+- Event-driven application design
+- Authentication and user session management
+- Client-side performance optimization
 
-## 📦 Deployment
-Deployed using Firebase Hosting on Google Cloud.
-
-## 👩‍💻 Author
-Pulagamsailaja
+## ▶️ How to Run
+1. Clone the repository  
+2. Configure Firebase project credentials  
+3. Open the app in a browser or deploy using Firebase Hosting
